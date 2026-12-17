@@ -9,3 +9,5 @@
 - Ship the smallest deterministic program possible: Node-only APIs, one fixed
   string, recursive output-directory creation, UTF-8 output, no dependencies
   and no randomness, so every run produces identical bytes.
+
+Validation: output length checked against the gate before writing.
